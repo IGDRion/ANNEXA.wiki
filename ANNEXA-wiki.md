@@ -1,4 +1,4 @@
-# Welcome to the ANNEXA wiki!
+# ANNEXA report description
 
 See an [example of report](https://github.com/IGDRion/ANNEXA/blob/main/examples/results/qc_gtf.pdf).
 
