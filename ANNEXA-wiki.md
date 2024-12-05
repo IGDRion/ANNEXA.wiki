@@ -1,4 +1,6 @@
-# ANNEXA report description
+# WIKI page for ANNEXA
+
+## ANNEXA report description
 
 See an [example of report](https://github.com/IGDRion/ANNEXA/blob/main/examples/results/qc_gtf.pdf).
 
@@ -12,7 +14,7 @@ ANNEXA reports QC visuals plots at 3 levels of annotation : gene, transcript and
 
 :warning: Be sure to match genome assembly version and transcriptome file (with or without chr).
 
-## GENE characterization
+### GENE characterization
 
 - page3 : **Number of genes**
 
@@ -46,7 +48,7 @@ Number of known genes (wrt biotypes) with extension thanks to novel isoforms in 
 
 Distribution of gene extensions lengths (at the genomic level) of gene from input annotation with novel isoforms.
 
-## TRANSCRIPT level
+### TRANSCRIPT level
 
 - Page 12: **Number of transcripts**
 
@@ -60,7 +62,7 @@ Same as page 4 on transcript level.
 
 Proportion of transcripts with 1 (stide) versus >= 2 exons (normal), according to source and biotype.
 
-## EXON level
+### EXON level
 
 - Page 16: **Number of exon**
 
@@ -69,3 +71,16 @@ Number of exons per biotypes (lncRNAs/mRNAs) and source (from *refannot* i.e. kn
 - Page 17: **Exon length distribution**
 
 Same as page 4 on exon level.
+
+## Fitlering operations
+
+With the `--filter ` option, ANNEXA can provide 2 types of annotations:
+
+- FULL: include all novel transcripts without any filtering.
+- FILTER: include novel transcripts respecting filtering options.
+
+For the latter, all novel transcripts are filtered based on their **NDR** cutoff (Bambu tool) and/or **TFK** cutoff (Bambu and Stringtie).
+ANNEXA options can be summarized in the follong figure:
+ ![ANNEXA_filter_operation](./ANNEXA_filter_operation/ANNEXA_filter_operation.001.png)
+
+NB: Note that the option `--prefilter_ndr` is used for the bambu tool to pre-filter novel transcripts having low NDR values (in order to speed up TFK process).
