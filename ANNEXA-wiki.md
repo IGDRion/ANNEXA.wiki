@@ -74,13 +74,12 @@ Same as page 4 on exon level.
 
 ## Fitlering operations
 
-With the `--filter ` option, ANNEXA can provide 2 types of annotations:
+With ANNEXA `--filter` option, the workflow provides 2 sets of `.gtf` annotations:
 
-- FULL: include all novel transcripts without any filtering.
-- FILTER: include novel transcripts respecting filtering options.
+- **FULL** (or exhaustive): includes all novel transcripts without any filtering.
+- **FILTER** (or stringent): includes novel transcripts respecting filtering options.
 
-For the latter, all novel transcripts are filtered based on their **NDR** cutoff (Bambu tool) and/or **TFK** cutoff (Bambu and Stringtie).
-ANNEXA options can be summarized in the follong figure:
- ![ANNEXA_filter_operation](./ANNEXA_filter_operation/ANNEXA_filter_operation.001.png)
-
-NB: Note that the option `--prefilter_ndr` is used for the bambu tool to pre-filter novel transcripts having low NDR values (in order to speed up TFK process).
+For the latter, all novel transcripts are filtered based on their **[NDR](https://github.com/GoekeLab/bambu?tab=readme-ov-file#modulating-the-sensitivity-of-discovery-pre-and-post-analysis)** cutoff (Bambu tool) and/or **[TFK](https://github.com/IGDRion/TransforKmers)** cutoff (Bambu and Stringtie).
+ANNEXA filtering options can be summarized in the following figure:
+ ![ANNEXA_filter_operation](./ANNEXA_filter_operation_20-12-24/ANNEXA_filter_operation_20-12-24.001.png)
+NB: Note the option `--bambu_singleexon`, which is TRUE (by default) may include lots of single exon transcripts (SETs) in Bambu and potentially high number of false positive in the FULL set of annotation.
