@@ -16,7 +16,7 @@ ANNEXA reports QC visuals plots at 3 levels of annotation : gene, transcript and
 
 ### GENE characterization
 
-- page3 : **Number of genes**
+- page3 : **Number of known and novel genes**
 
 Number of genes per biotypes (lncRNAs/mRNAs) and source (from *refannot* i.e. known or novel).
 
@@ -28,7 +28,7 @@ Distribution of gene lengths per biotypes (lncRNAs/mRNAs) and source. Gene lengt
 
 Proportion of genes with 1 (strides) versus at least 2 (no stride) isoforms, according to biotype and source.
 
-- Page 6: **Distribution of gene counts**
+- Page 6: **Distribution of gene read counts**
 
 Distribution of gene expression per biotypes (lncRNAs/mRNAs) and source accross all **bamsample** (sum of `gene_count`).
 
@@ -36,7 +36,7 @@ Distribution of gene expression per biotypes (lncRNAs/mRNAs) and source accross 
 
 Number of genes expressed in N samples (`gene_count` >1)
 
-- Page 8: **Distribution of gene counts wrt Breadth of expression**
+- Page 8: **Distribution of gene read counts wrt Breadth of expression**
 
 Number of novel genes (log) based on isoform number and number of samples with `gene_count` >1
 
@@ -50,9 +50,9 @@ Distribution of gene extensions lengths (at the genomic level) of gene from inpu
 
 ### TRANSCRIPT level
 
-- Page 12: **Number of transcripts**
+- Page 12: **Number of transcripts in known and novel genes**
 
-Number of transcripts, according to biotype and source, which are already in the input annotation (darker), novel isoforms of known genes (intermediate) and novel transcripts from novel gene (lighter).
+Number of transcripts, according to biotype and source, which are already in the input annotation (darker), novel (N) isoforms of known (K) genes (intermediate) and novel transcripts from novel gene (lighter).
 
 - Page 13: **Transcript length distribution**
 
